@@ -5,7 +5,7 @@ const messages = [
   "Năm mới bình an", 
   "Happy New Year 2026",
   "Sớm thoát ế nhé", 
-  "Forever and Always",
+  "Năm mới sẽ có ny",
   "Chúc năm mới vui vẻ",
   "Mãi bên nhau nhé",
   "Năm mới hạnh phúc",
@@ -400,3 +400,4 @@ let musicStarted = false;
     }
   }, 1000);
 });
+
